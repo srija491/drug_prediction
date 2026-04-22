@@ -1,0 +1,37 @@
+Disease,Symptom_1,Symptom_2,Symptom_3,Symptom_4,Symptom_5
+Common Cold,continuous_sneezing,runny_nose,cough,mild_fever,throat_irritation
+Influenza,high_fever,cough,fatigue,chills,headache
+Bronchitis,cough,phlegm,chest_pain,fatigue,breathlessness
+Asthma,cough,breathlessness,chest_pain,wheezing,fatigue
+Pneumonia,high_fever,cough,phlegm,chest_pain,breathlessness
+Tuberculosis,cough,high_fever,chest_pain,blood_in_sputum,fatigue
+Allergy,continuous_sneezing,itching,skin_rash,watering_from_eyes,congestion
+Rhinitis,continuous_sneezing,runny_nose,congestion,itching,watering_from_eyes
+GERD,stomach_pain,acidity,nausea,vomiting,loss_of_appetite
+Peptic Ulcer,stomach_pain,acidity,nausea,vomiting,loss_of_appetite
+Gastroenteritis,stomach_pain,nausea,vomiting,diarrhoea,high_fever
+Constipation,constipation,stomach_pain,abdominal_pain,loss_of_appetite,indigestion
+Diarrhea,diarrhoea,stomach_pain,nausea,loss_of_appetite,dehydration
+Malaria,high_fever,chills,sweating,headache,muscle_pain
+Typhoid,high_fever,headache,weakness_in_limbs,stomach_pain,rash
+Dengue Fever,high_fever,headache,muscle_pain,joint_pain,rash
+Jaundice,yellowish_skin,dark_urine,abdominal_pain,nausea,fatigue
+Chickenpox,high_fever,skin_rash,itching,fatigue,headache
+Fungal Infection,itching,skin_rash,redness_of_eyes,burning_micturition,discharge
+Eczema,itching,skin_rash,redness_of_eyes,swelling_joints,fatigue
+Psoriasis,skin_rash,itching,skin_peeling,joint_pain,stiff_neck
+Diabetes,increased_appetite,weight_loss,fatigue,weakness_in_limbs,excessive_hunger
+Hypertension,headache,dizziness,chest_pain,fatigue,breathing_difficulty
+Migraine,headache,nausea,vomiting,visual_disturbances,weakness_in_limbs
+Arthritis,joint_pain,swelling_joints,stiff_neck,movement_stiffness,weakness_in_limbs
+Osteoarthritis,joint_pain,movement_stiffness,swelling_joints,knee_pain,hip_joint_pain
+Rheumatoid Arthritis,joint_pain,swelling_joints,stiff_neck,fatigue,muscle_pain
+Urinary Tract Infection,burning_micturition,spotting_urination,bladder_discomfort,high_fever,nausea
+Kidney Stones,back_pain,spotting_urination,nausea,vomiting,high_fever
+Hypothyroidism,fatigue,weight_gain,constipation,depression,cold_hands_and_feets
+Hyperthyroidism,weight_loss,fast_heart_rate,anxiety,sweating,weakness_in_limbs
+Sinusitis,sinus_pressure,headache,congestion,cough,throat_irritation
+Anxiety Disorder,anxiety,restlessness,fast_heart_rate,sweating,tremors
+Depression,depression,fatigue,lethargy,loss_of_appetite,weight_loss
+Measles,high_fever,cough,runny_nose,rash,fatigue
+Mumps,high_fever,headache,muscle_pain,swelled_lymph_nodes,loss_of_appetite
